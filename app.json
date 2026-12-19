@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Castor",
+    "slug": "castor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "castor",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "studio.zendtay.castor.signer.apk"
+    },
+    "android": {
+      "package": "studio.zendtay.castor.signer.apk",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F6F0E7"
+      },
+      "permissions": []
+    },
+    "plugins": [
+      "expo-font",
+      "./plugins/with-keyboard",
+      "./plugins/with-gradle-speed",
+      "./plugins/with-keyforge",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "useLegacyPackaging": true,
+            "buildArchs": [
+              "arm64-v8a"
+            ]
+          }
+        }
+      ]
+    ]
+  }
+}

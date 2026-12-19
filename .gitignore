@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+
+# Artefactos de compilación
+android/app/build/
+android/build/
+android/.gradle/
+android/.kotlin/
+.gradle/
+
+# Config local (rutas de máquina)
+android/local.properties
+
+# Expo / temporales
+.expo/
+*.log
+npm-debug.*
+yarn-error.*
+
+# Firmas: NUNCA subir llaveros ni contraseñas
+*.jks
+*.keystore
+*.p12
+*.pfx
+!debug.keystore
+keystore.properties
+
+# SO
+.DS_Store
+Thumbs.db
